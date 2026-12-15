@@ -23,6 +23,7 @@ Ensuite aller sur http://localhost:8080
 - /ville?q=Saint : la liste des communes qui contiennent ce nom
 - /ville?q=Saint-Martin : page de choix entre les communes qui ont le meme nom
 - /ville?q= : erreur 400, il faut saisir une ville
+- /ville?q=A : erreur 400, le nom doit faire entre 2 et 60 caracteres
 - /ville?q=Zzzzz : erreur 404, aucune commune trouvee
 - /meteo?code=13001 : la page d'Aix-en-Provence avec la carte (previsions pas encore finies)
 - /meteo?code=99999 : erreur 404, la commune existe pas
