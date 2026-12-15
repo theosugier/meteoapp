@@ -8,7 +8,7 @@ Tout est fait en Go, pas de JavaScript.
 
 ## Lancer le projet
 
-Il faut Go 1.22 minimum.
+Il faut Go 1.27.1 minimum.
 
     git clone https://github.com/theosugier/meteoapp.git
     cd meteoapp
